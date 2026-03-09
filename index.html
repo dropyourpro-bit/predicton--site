@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cricket Prediction League</title>
+
+<style>
+
+body{
+font-family: Arial;
+background:#0f172a;
+color:white;
+text-align:center;
+}
+
+.container{
+margin-top:50px;
+}
+
+.match{
+background:#1e293b;
+padding:20px;
+border-radius:10px;
+width:300px;
+margin:auto;
+}
+
+button{
+padding:10px 20px;
+margin:10px;
+border:none;
+border-radius:5px;
+cursor:pointer;
+font-size:16px;
+}
+
+.india{
+background:#22c55e;
+color:white;
+}
+
+.aus{
+background:#ef4444;
+color:white;
+}
+
+.balance{
+margin-top:20px;
+font-size:20px;
+}
+
+</style>
+</head>
+
+<body>
+
+<h1>🏏 Cricket Prediction League</h1>
+
+<div class="container">
+
+<div class="match">
+
+<h2>India vs Australia</h2>
+
+<p>Predict the winner</p>
+
+<button class="india" onclick="predict('India')">India Win</button>
+
+<button class="aus" onclick="predict('Australia')">Australia Win</button>
+
+</div>
+
+<div class="balance">
+
+<p>Your Points: <span id="points">1000</span></p>
+
+</div>
+
+</div>
+
+<script>
+
+var points = 1000;
+
+function predict(team){
+
+alert("You predicted " + team);
+
+points = points - 100;
+
+document.getElementById("points").innerHTML = points;
+
+}
+
+</script>
+
+</body>
+</html>
